@@ -15,3 +15,12 @@ output "cluster_name" {
 output "service_name" {
   value = aws_ecs_service.app.name
 }
+
+output "codeconnection_arn" {
+  description = "Conexión GitHub: autorizarla en la consola tras el apply"
+  value       = aws_codestarconnections_connection.github.arn
+}
+
+output "pipeline_name" {
+  value = aws_codepipeline.main.name
+}

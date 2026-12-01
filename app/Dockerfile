@@ -1,4 +1,4 @@
-FROM nginx:1.27-alpine
+FROM public.ecr.aws/docker/library/nginx:1.27-alpine
 
 # jq para leer el JSON del endpoint de metadatos de ECS
 RUN apk add --no-cache jq

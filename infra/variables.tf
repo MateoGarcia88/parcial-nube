@@ -15,3 +15,15 @@ variable "container_name" {
   type        = string
   default     = "app"
 }
+
+variable "github_repo" {
+  description = "Repositorio de GitHub (usuario/repo) que dispara el pipeline"
+  type        = string
+  default     = "MateoGarcia88/parcial-nube"
+}
+
+variable "github_branch" {
+  description = "Rama que dispara el pipeline"
+  type        = string
+  default     = "main"
+}
